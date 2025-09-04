@@ -20,7 +20,8 @@ int main() {
     for (int i = 0; i < size; i++) {
         for (int j = i + 1; j< size; ) {
             if (arr[i] == arr[j]) {
-                for (int k = j; k < size - 1; k++) {
+                for (int k = j; k < size - 1; k++) //duplicate element is deleted by shifting elements to  left
+                    {
                     arr[k] = arr[k + 1];
                 }
                 size--; 
@@ -38,3 +39,4 @@ int main() {
 
     return 0;
 }
+
